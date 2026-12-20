@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Redirecting… | nithishlabs</title>
+    <script>
+      // SPA fallback for GitHub Pages (client-only builds).
+      // During full prerendered builds, scripts/prerender.mjs replaces dist/404.html
+      // with the full React Router SPA shell directly.
+      (function () {
+        var l = window.location;
+        var redirect =
+          l.protocol +
+          '//' +
+          l.hostname +
+          (l.port ? ':' + l.port : '') +
+          '/?/' +
+          l.pathname.slice(1).replace(/&/g, '~and~') +
+          (l.search ? '&' + l.search.slice(1).replace(/&/g, '~and~') : '') +
+          l.hash;
+        l.replace(redirect);
+      })();
+    </script>
+  </head>
+  <body style="background:#090A0D;color:#E6E8EE;font-family:system-ui,sans-serif;padding:2rem;">
+    <p>Redirecting to <a href="/" style="color:#E6E8EE;">nithishlabs</a>…</p>
+  </body>
+</html>
